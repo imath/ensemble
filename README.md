@@ -1,8 +1,8 @@
 # Ensemble
 
-Ensemble est un thème pour [Retraceur](https://retraceur.github.io/) composé de gabarits de blocs.
+Ensemble is a [Retraceur](https://retraceur.github.io/) block theme.
 
-## Configuration requise
+## Required configuration
 
-- Retraceur 1.0.0.
-- PHP 7.4 et au delà.
+- Retraceur 4.0.0.
+- PHP 7.4.
