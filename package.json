@@ -1,6 +1,6 @@
 {
 	"name": "ensemble",
-	"version": "1.2.0-alpha",
+	"version": "1.1.9",
 	"description": "Ensemble uses block templates to display a Retraceur site content.",
 	"scripts": {
 		"start": "wp-scripts start --config src/webpack.config.js",
