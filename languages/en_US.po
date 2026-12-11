@@ -2,10 +2,10 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Ensemble\n"
+"Project-Id-Version: Ensemble 1.1.10\n"
 "Report-Msgid-Bugs-To: https://github.com/imath/ensemble/issues\n"
-"POT-Creation-Date: 2024-12-26T12:43:18+00:00\n"
-"PO-Revision-Date: 2024-12-26 13:50+0100\n"
+"POT-Creation-Date: 2026-12-11T23:12:38+00:00\n"
+"PO-Revision-Date: 2026-12-12 00:14+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: en_US\n"
@@ -13,13 +13,18 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 2.3.1\n"
+"X-Generator: Poedit 3.10\n"
 "X-Domain: ensemble\n"
 
 #. Theme Name of the theme
 #: style.css
 msgid "Ensemble"
 msgstr "Ensemble"
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://github.com/imath/ensemble"
+msgstr "https://github.com/imath/ensemble"
 
 #. Description of the theme
 #: style.css
@@ -34,46 +39,11 @@ msgid "imath"
 msgstr "imath"
 
 #. translators: %s: Name of current post. Only visible to screen readers
-#: functions.php:281
+#: functions.php:68
+#, php-format
 msgid ""
 "Poursuivre la lecture<span class=\"screen-reader-text\"> de \"%s\"</span>"
 msgstr "Read more<span class=\"screen-reader-text\"> of \"%s\"</span>"
-
-#: functions.php:377
-msgid "Signets"
-msgstr "Bookmarks"
-
-#: functions.php:378
-msgid "Articles"
-msgstr "Posts"
-
-#: functions.php:379
-msgid "Brèves"
-msgstr "Briefs"
-
-#. translators: %s is the post published date.
-#: functions.php:405
-msgid "Signet publié le %s"
-msgstr "Bookmark published on %s"
-
-#. translators: %s is the post published date.
-#: functions.php:407
-msgid "Brève publiée le %s"
-msgstr "Brief published on %s"
-
-#. translators: %d is the post ID.
-#: functions.php:435
-msgid "Signet #%d"
-msgstr "Bookmark #%d"
-
-#. translators: %d is the post ID.
-#: functions.php:437
-msgid "Brève #%d"
-msgstr "Brief #%d"
-
-#: functions.php:643
-msgid "S’abonner au flux de ce type de publication"
-msgstr "Subscribe to the feed for this type of publication"
 
 #: patterns/404.php
 msgctxt "Pattern title"
@@ -86,6 +56,7 @@ msgstr "Dead-end inside the Invalides basement"
 
 #. Translators: %s is the Unsplash link for the photo.
 #: patterns/404.php:20
+#, php-format
 msgid "Photo d’imath sur %s"
 msgstr "Imath‘s picture from %s"
 
@@ -159,6 +130,7 @@ msgstr "Footer Ensemble"
 
 #. Translators: Retraceur link.
 #: patterns/footer.php:34
+#, php-format
 msgid "Fièrement propulsé par %s"
 msgstr "Proudly powered by %s"
 
@@ -168,6 +140,7 @@ msgstr "https://retraceur.github.io/"
 
 #. translators: 1: Theme name, 2: Theme author.
 #: patterns/footer.php:42
+#, php-format
 msgid "Thème: %1$s de %2$s."
 msgstr "Theme: %1$s from %2$s."
 
@@ -231,69 +204,6 @@ msgstr "Bookmark published on"
 msgctxt "Pattern title"
 msgid "Site Header search"
 msgstr "Site Header search"
-
-#: assets/blocks/signet/index.js:1
-msgid "Signet"
-msgstr "Bookmark"
-
-#: assets/blocks/signet/index.js:1
-msgid ""
-"Coller l’URL du signet pour récupérer les informations nécessaires à son "
-"aperçu."
-msgstr ""
-"Paste the bookmark URL to retrieve the information needed to preview it."
-
-#: assets/blocks/signet/index.js:1
-msgid "Insérer l’URL du signet pour obtenir son aperçu…"
-msgstr "Insert bookmark URL to preview…"
-
-#: assets/blocks/signet/index.js:1
-msgid "Intégrer"
-msgstr "Embed"
-
-#: assets/blocks/signet/index.js:1
-msgid "Intégration en cours…"
-msgstr "Embedding…"
-
-#: assets/blocks/signet/index.js:1
-msgid ""
-"Il n’a pas été possible de récupérer les informations nécessaires à l’aperçu "
-"de votre signet."
-msgstr "Retrieving the information needed to preview your bookmark failed."
-
-#: assets/blocks/signet/index.js:1
-msgid "Accéder au signet."
-msgstr "Open bookmark."
-
-#: assets/blocks/image-a-la-une/block.json
-msgctxt "block title"
-msgid "Image à la une"
-msgstr "Featured image"
-
-#: assets/blocks/image-a-la-une/block.json
-msgctxt "block description"
-msgid "Affiche l’image à la une d’une publication"
-msgstr "Displays the post’s featured image"
-
-#: assets/blocks/post-format-template/block.json
-msgctxt "block title"
-msgid "Gabarit des formats d’article"
-msgstr "Post formats template"
-
-#: assets/blocks/post-format-template/block.json
-msgctxt "block description"
-msgid "Vérifie si le format est à appliquer"
-msgstr "Checks whether to apply a post format"
-
-#: assets/blocks/signet/block.json
-msgctxt "block title"
-msgid "Signet"
-msgstr "Bookmark"
-
-#: assets/blocks/signet/block.json
-msgctxt "block description"
-msgid "Embarque une visualisation du lien"
-msgstr "Provides a link preview"
 
 #: theme.json
 msgctxt "Color name"
@@ -394,6 +304,3 @@ msgstr "Page header"
 msgctxt "Template part name"
 msgid "Pied de page"
 msgstr "Page footer"
-
-#~ msgid "https://fr.wordpress.org/"
-#~ msgstr "https://wordpress.org/"

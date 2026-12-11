@@ -1,4 +1,4 @@
-# Copyright (C) 2024 imath
+# Copyright (C) 2026 imath
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
@@ -9,14 +9,19 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2024-12-26T12:43:18+00:00\n"
+"POT-Creation-Date: 2026-12-11T23:12:38+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.10.0\n"
+"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: ensemble\n"
 
 #. Theme Name of the theme
 #: style.css
 msgid "Ensemble"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://github.com/imath/ensemble"
 msgstr ""
 
 #. Description of the theme
@@ -30,44 +35,9 @@ msgid "imath"
 msgstr ""
 
 #. translators: %s: Name of current post. Only visible to screen readers
-#: functions.php:281
+#: functions.php:68
+#, php-format
 msgid "Poursuivre la lecture<span class=\"screen-reader-text\"> de \"%s\"</span>"
-msgstr ""
-
-#: functions.php:377
-msgid "Signets"
-msgstr ""
-
-#: functions.php:378
-msgid "Articles"
-msgstr ""
-
-#: functions.php:379
-msgid "Brèves"
-msgstr ""
-
-#. translators: %s is the post published date.
-#: functions.php:405
-msgid "Signet publié le %s"
-msgstr ""
-
-#. translators: %s is the post published date.
-#: functions.php:407
-msgid "Brève publiée le %s"
-msgstr ""
-
-#. translators: %d is the post ID.
-#: functions.php:435
-msgid "Signet #%d"
-msgstr ""
-
-#. translators: %d is the post ID.
-#: functions.php:437
-msgid "Brève #%d"
-msgstr ""
-
-#: functions.php:643
-msgid "S’abonner au flux de ce type de publication"
 msgstr ""
 
 #: patterns/404.php
@@ -81,6 +51,7 @@ msgstr ""
 
 #. Translators: %s is the Unsplash link for the photo.
 #: patterns/404.php:20
+#, php-format
 msgid "Photo d’imath sur %s"
 msgstr ""
 
@@ -152,6 +123,7 @@ msgstr ""
 
 #. Translators: Retraceur link.
 #: patterns/footer.php:34
+#, php-format
 msgid "Fièrement propulsé par %s"
 msgstr ""
 
@@ -161,6 +133,7 @@ msgstr ""
 
 #. translators: 1: Theme name, 2: Theme author.
 #: patterns/footer.php:42
+#, php-format
 msgid "Thème: %1$s de %2$s."
 msgstr ""
 
@@ -224,64 +197,6 @@ msgstr ""
 #: patterns/site-header-search.php
 msgctxt "Pattern title"
 msgid "Site Header search"
-msgstr ""
-
-#: assets/blocks/signet/index.js:1
-msgid "Signet"
-msgstr ""
-
-#: assets/blocks/signet/index.js:1
-msgid "Coller l’URL du signet pour récupérer les informations nécessaires à son aperçu."
-msgstr ""
-
-#: assets/blocks/signet/index.js:1
-msgid "Insérer l’URL du signet pour obtenir son aperçu…"
-msgstr ""
-
-#: assets/blocks/signet/index.js:1
-msgid "Intégrer"
-msgstr ""
-
-#: assets/blocks/signet/index.js:1
-msgid "Intégration en cours…"
-msgstr ""
-
-#: assets/blocks/signet/index.js:1
-msgid "Il n’a pas été possible de récupérer les informations nécessaires à l’aperçu de votre signet."
-msgstr ""
-
-#: assets/blocks/signet/index.js:1
-msgid "Accéder au signet."
-msgstr ""
-
-#: assets/blocks/image-a-la-une/block.json
-msgctxt "block title"
-msgid "Image à la une"
-msgstr ""
-
-#: assets/blocks/image-a-la-une/block.json
-msgctxt "block description"
-msgid "Affiche l’image à la une d’une publication"
-msgstr ""
-
-#: assets/blocks/post-format-template/block.json
-msgctxt "block title"
-msgid "Gabarit des formats d’article"
-msgstr ""
-
-#: assets/blocks/post-format-template/block.json
-msgctxt "block description"
-msgid "Vérifie si le format est à appliquer"
-msgstr ""
-
-#: assets/blocks/signet/block.json
-msgctxt "block title"
-msgid "Signet"
-msgstr ""
-
-#: assets/blocks/signet/block.json
-msgctxt "block description"
-msgid "Embarque une visualisation du lien"
 msgstr ""
 
 #: theme.json
