@@ -157,23 +157,6 @@ main .search-header {
 	gap: 5px;
 }
 
-figure.wp-block-ensemble-image-a-la-une {
-	max-width: 800px;
-	margin-bottom: 24px;
-}
-
-.entry-header .wp-block-ensemble-image-a-la-une img,
-body.page .wp-block-ensemble-image-a-la-une img {
-	max-width: 100%;
-	height: auto;
-}
-
-.entry-header .wp-block-ensemble-image-a-la-une .wp-element-caption,
-body.page .wp-block-ensemble-image-a-la-une .wp-element-caption {
-	text-align: center;
-	font-size: var(--wp--preset--font-size--ultra-petite);
-}
-
 .entry-content .ensemble-more-link {
 	margin-block-end: var(--wp--style--block-gap);
 }

@@ -3,10 +3,7 @@
 	"version": "1.1.9",
 	"description": "Ensemble uses block templates to display a Retraceur site content.",
 	"scripts": {
-		"start": "wp-scripts start --config src/webpack.config.js",
-		"build": "wp-scripts build --config src/webpack.config.js",
-		"pot": "wp i18n make-pot . languages/ensemble.pot --domain='ensemble' --exclude=\".git,node_modules,languages,templates,src\" --headers='{\"Project-Id-Version\": \"Ensemble\", \"Report-Msgid-Bugs-To\": \"https://github.com/imath/ensemble/issues\", \"Last-Translator\": \"imath <contact@imathi.eu>\"}'",
-		"zip": "wp-scripts plugin-zip"
+		"pot": "wp i18n make-pot . languages/ensemble.pot --domain='ensemble' --exclude=\".git,node_modules,languages,templates,src\" --headers='{\"Project-Id-Version\": \"Ensemble\", \"Report-Msgid-Bugs-To\": \"https://github.com/imath/ensemble/issues\", \"Last-Translator\": \"imath <contact@imathi.eu>\"}'"
 	},
 	"repository": {
 		"type": "git",
@@ -22,24 +19,5 @@
 	"bugs": {
 		"url": "https://github.com/imath/ensemble/issues"
 	},
-	"homepage": "https://github.com/imath/ensemble#readme",
-	"devDependencies": {
-		"@wordpress/scripts": "^25.2.0",
-		"@wordpress/babel-preset-default": "^7.9.0",
-		"@wordpress/browserslist-config": "^5.8.0"
-	},
-	"browserslist": [
-		"extends @wordpress/browserslist-config"
-	],
-	"files": [
-		"assets",
-		"languages",
-		"parts",
-		"patterns",
-		"templates",
-		"functions.php",
-		"screenshot.png",
-		"style.css",
-		"theme.json"
-	]
+	"homepage": "https://github.com/imath/ensemble#readme"
 }
