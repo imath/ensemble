@@ -7,37 +7,37 @@
 				{
 					"slug": "principale",
 					"color": "#404040",
-					"name": "Principale"
+					"name": "Primary"
 				},
 				{
 					"slug": "secondaire",
 					"color": "#767676",
-					"name": "Secondaire"
+					"name": "Secondary"
 				},
 				{
 					"slug": "tertiaire",
 					"color": "#ffffff",
-					"name": "Tertiaire"
+					"name": "Tertiairy"
 				},
 				{
 					"slug": "bleu-tres-fonce",
 					"color": "#23282d",
-					"name": "Bleu très foncé"
+					"name": "Very dark blue"
 				},
 				{
 					"slug": "gris-tres-leger",
 					"color": "#eeeeee",
-					"name": "Gris très léger"
+					"name": "Very soft grey"
 				},
 				{
 					"slug": "gris-tres-fonce",
 					"color": "#444444",
-					"name": "Gris très foncé"
+					"name": "Very dark grey"
 				},
 				{
 					"slug": "cyan-tres-fonce",
 					"color": "#044f51",
-					"name": "Cyan très foncé"
+					"name": "Very darck cyan"
 				}
 			]
 		},
@@ -91,32 +91,32 @@
 				{
 					"slug": "ultra-petite",
 					"size": "0.857142857rem",
-					"name": "Ultra petite"
+					"name": "Very small"
 				},
 				{
 					"slug": "petite",
 					"size": "0.875rem",
-					"name": "Petite"
+					"name": "Small"
 				},
 				{
 					"slug": "moyenne",
 					"size": "1rem",
-					"name": "Moyenne"
+					"name": "Medium"
 				},
 				{
 					"slug": "grande",
 					"size": "1.5rem",
-					"name": "Grande"
+					"name": "Big"
 				},
 				{
 					"slug": "tres-grande",
 					"size": "2rem",
-					"name": "Très grande"
+					"name": "Very big"
 				},
 				{
 					"slug": "ultra-grande",
 					"size": "2.25rem",
-					"name": "Ultra grande"
+					"name": "Huge"
 				}
 			],
 			"lineHeight": true
@@ -229,22 +229,22 @@
 	"customTemplates": [
 		{
 			"name": "about-me",
-			"title": "Page à propos",
+			"title": "About page",
 			"postTypes": ["page"]
 		},
 		{
 			"name": "search-page",
-			"title": "Page de recherche",
+			"title": "Search page",
 			"postTypes": ["page"]
 		},
 		{
 			"name": "page-no-title",
-			"title": "Page sans titre",
+			"title": "Page without title",
 			"postTypes": ["page"]
 		},
 		{
 			"name": "contact-page",
-			"title": "Formulaire de contact",
+			"title": "Contact form",
 			"postTypes": ["page"]
 		}
 	],
@@ -252,12 +252,12 @@
 		{
 			"area": "header",
 			"name": "header",
-			"title": "Entête de page"
+			"title": "Page header"
 		},
 		{
 			"area": "footer",
 			"name": "footer",
-			"title": "Pied de page"
+			"title": "Page footer"
 		}
 	]
 }

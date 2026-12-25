@@ -13,5 +13,5 @@
  * @since 1.0.0
  */
 
-printf( '<!-- wp:query-pagination-previous {"label":"%s"} /-->', esc_html__( 'Publications plus récentes', 'ensemble' ) );
-printf( '<!-- wp:query-pagination-next {"label":"%s"} /-->', esc_html__( 'Publications plus anciennes', 'ensemble' ) );
+printf( '<!-- wp:query-pagination-previous {"label":"%s"} /-->', esc_html__( 'Newer posts', 'ensemble' ) );
+printf( '<!-- wp:query-pagination-next {"label":"%s"} /-->', esc_html__( 'Older posts', 'ensemble' ) );

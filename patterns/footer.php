@@ -31,7 +31,7 @@
 		<?php
 		printf(
 			/* Translators: Retraceur link. */
-			esc_html__( 'Fièrement propulsé par %s', 'ensemble' ),
+			esc_html__( 'Proudly powered by %s', 'ensemble' ),
 			'<a href="' . esc_url( __( 'https://retraceur.github.io/', 'ensemble' ) ) . '" rel="nofollow">Retraceur</a>'
 		);
 		?>
@@ -39,7 +39,7 @@
 		<?php
 		printf(
 			/* translators: 1: Theme name, 2: Theme author. */
-			esc_html__( 'Thème: %1$s de %2$s.', 'ensemble' ),
+			esc_html__( 'Theme: %1$s from %2$s.', 'ensemble' ),
 			'<i><a href="' . esc_url( 'https://github.com/imath/ensemble' ) .'">Ensemble</a></i>',
 			'<a href="' . esc_url( 'https://imathi.eu/' ) .'">imath</a>'
 		);

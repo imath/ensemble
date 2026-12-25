@@ -10,9 +10,9 @@
  */
 ?>
 <!-- wp:heading {"level":3} -->
-<h3><?php esc_html_e( 'Ouch, rien par ici !', 'ensemble' ); ?></h3>
+<h3><?php esc_html_e( 'Ouch, nothing there !', 'ensemble' ); ?></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p><?php echo esc_html_x( 'Le site n’a pas trouvé ce que vous recherchez. Utilisez le formulaire ci-dessous pour réssayer avec un texte différent.', 'Message to convey that a webpage could not be found', 'ensemble' ); ?></p>
+<p><?php echo esc_html_x( 'We couldn’t find what you are looking for. Please use the form below to try a new search with different keywords.', 'Message to convey that a webpage could not be found', 'ensemble' ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:pattern {"slug":"ensemble/search-form"} /-->

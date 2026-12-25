@@ -65,7 +65,7 @@ function ensemble_content_more_link() {
 		sprintf(
 			wp_kses(
 				/* translators: %s: Name of current post. Only visible to screen readers */
-				__( 'Poursuivre la lecture<span class="screen-reader-text"> de "%s"</span>', 'ensemble' ),
+				__( 'Read more<span class="screen-reader-text"> of "%s"</span>', 'ensemble' ),
 				array(
 					'span' => array(
 						'class' => array(),
