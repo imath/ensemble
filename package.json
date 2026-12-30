@@ -1,6 +1,6 @@
 {
 	"name": "ensemble",
-	"version": "1.2.0-alpha",
+	"version": "1.2.0",
 	"description": "Ensemble uses block templates to display a Retraceur powered Website's content.",
 	"scripts": {
 		"pot": "wp i18n make-pot . languages/ensemble.pot --domain='ensemble' --exclude=\".git,node_modules,languages,templates,src\" --headers='{\"Project-Id-Version\": \"Ensemble\", \"Report-Msgid-Bugs-To\": \"https://github.com/imath/ensemble/issues\", \"Last-Translator\": \"imath <contact@imathi.eu>\"}'"
